@@ -1,5 +1,6 @@
 pipeline {
-  agent way
+  agent any
+  
   tools {
     gradle 'Gradle'
   }
