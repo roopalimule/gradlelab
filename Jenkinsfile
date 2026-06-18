@@ -6,7 +6,7 @@ Pipeline {
   stages {
     stage('Checkout'){
     steps {
-      git ''
+      git 'https://github.com/roopalimule/gradlelab.git'
     }
     }
     stage('build'){
