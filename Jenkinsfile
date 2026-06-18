@@ -10,7 +10,7 @@ pipeline {
       git 'https://github.com/roopalimule/gradlelab.git'
     }
     }
-    stage('build'){
+    stage('Build'){
     steps {
       sh 'gradle build'
     }
