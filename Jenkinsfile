@@ -1,4 +1,4 @@
-Pipeline {
+pipeline {
   agent way
   tools {
     gradle 'Gradle'
